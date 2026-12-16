@@ -2,5 +2,7 @@
   "tabWidth": 2,
   "useTabs": false,
   "printWidth": 80,
-  "htmlSingleAttributePerLine": true
+  "htmlSingleAttributePerLine": true,
+  "plugins": ["prettier-plugin-tailwindcss"],
+  "tailwindStylesheet": "./tailwind.css"
 }
